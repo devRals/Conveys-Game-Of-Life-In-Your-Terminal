@@ -186,7 +186,7 @@ impl GameOfLife {
 
         Ok(GameOfLife {
             grid,
-            update_tick_duration: 300,
+            update_tick_duration: 100,
             paused: false,
             should_quit: false,
             skip_tick: false,

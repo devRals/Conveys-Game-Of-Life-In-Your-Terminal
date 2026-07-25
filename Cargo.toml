@@ -1,0 +1,9 @@
+[package]
+name = "conveys-game-of-life"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+color-eyre = "0.6.5"
+rand = "0.10.2"
+ratatui = "0.30.2"
